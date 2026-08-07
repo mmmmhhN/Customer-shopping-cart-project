@@ -20,3 +20,6 @@ class ShoppingCart:
 
     def get_total(self):
         return sum(self.items.values)
+
+    def __len__(self):
+        return len(self.items)
