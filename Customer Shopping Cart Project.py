@@ -1,4 +1,4 @@
-class Shoppingcart:
+class ShoppingCart:
     def __init__(self):
         self.items = {}
 
@@ -17,3 +17,6 @@ class Shoppingcart:
     def showitem(self, item, count):
         for item, count in self.items.items():
             print(item=count)
+
+    def get_total(self):
+        return sum(self.items.values)
