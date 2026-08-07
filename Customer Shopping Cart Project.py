@@ -7,3 +7,9 @@ class Shoppingcart:
 
     def remov(self, item):
         del self.items[item.capitalize()]
+
+    def __getitem__(self, item):
+        return self.items[item.capitalize()]
+
+    def __setitem__(self, item, count):
+        self.items[item.capitalize()] = count
