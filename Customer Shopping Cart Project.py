@@ -13,3 +13,7 @@ class Shoppingcart:
 
     def __setitem__(self, item, count):
         self.items[item.capitalize()] = count
+
+    def showitem(self, item, count):
+        for item, count in self.items.items():
+            print(item=count)
